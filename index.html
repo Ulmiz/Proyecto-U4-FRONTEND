@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedStar - Clínica Médica</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="movil.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+</head>
+
+<body>
+    <header id="inicio" class="barra_superior">
+        <section class="contenedor_superior ancho margen">
+            <section class="datos_superior">
+                <p><i class="icono_superior fa-solid fa-location-dot"></i> Av. Médica #120, Mérida</p>
+                <p><i class="icono_superior fa-solid fa-phone"></i> (999) 123-4567</p>
+                <p><i class="icono_superior fa-solid fa-envelope"></i> citas@medstar.com</p>
+            </section>
+            <section class="redes_superior">
+                <a href="#"><i class="icono_red fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="icono_red fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="icono_red fa-brands fa-whatsapp"></i></a>
+            </section>
+        </section>
+    </header>
+
+    <section class="barra_nav">
+        <section class="contenedor_nav ancho margen">
+            <figure class="logo_principal">
+                <img src="imagenes/logo.png" alt="MedStar Clínica Médica">
+            </figure>
+
+            <a href="#" id="iconomenu" class="btn_menu">
+                <i class="icono_menu fa-solid fa-bars"></i>
+            </a>
+
+            <nav id="cajamenu" class="lista_menu">
+                <a href="#inicio" class="enlace_menu">Inicio</a>
+                <a href="#nosotros" class="enlace_menu">Nosotros</a>
+                <a href="#servicios" class="enlace_menu">Servicios</a>
+                <a href="#galeria" class="enlace_menu">Galería</a>
+                <a href="#equipo" class="enlace_menu">Equipo</a>
+                <a href="#faq" class="enlace_menu">Preguntas</a>
+                <a href="#contacto" class="enlace_menu">Contacto</a>
+            </nav>
+
+            <a href="#" id="abrirmodal" class="btn_celeste btn_cita_nav">Agendar Cita</a>
+        </section>
+    </section>
+
+    <main>
+        <section class="callbacks_container"> <!-- lo pongo como en los ejemplos por asi acaso xdd -->
+            <ul class="rslides">
+                <li>
+                    <img src="imagenes/slide1.jpg" alt="Atención médica integral">
+                    <article class="caption">
+                        <p class="subtitulo_slide">BIENVENIDO A MEDSTAR</p>
+                        <h1 class="titulo_slide">Tu Aliado en Salud y Bienestar</h1>
+                        <p class="texto_slide">Atención médica personalizada, diagnósticos oportunos y especialistas
+                            dedicados a cuidar de ti y tu familia.</p>
+                        <a href="#servicios" class="btn_celeste">Explorar Servicios</a>
+                    </article>
+                </li>
+                <li>
+                    <img src="imagenes/slide2.jpg" alt="Tecnología médica moderna">
+                    <article class="caption">
+                        <p class="subtitulo_slide">TECNOLOGÍA DE VANGUARDIA</p>
+                        <h2 class="titulo_slide">Diagnósticos Precisos y Confiables</h2>
+                        <p class="texto_slide">Contamos con laboratorio clínico, imagenología digital y consultorios
+                            equipados para tu tranquilidad.</p>
+                        <a href="#equipo" class="btn_celeste">Conocer Médicos</a>
+                    </article>
+                </li>
+                <li>
+                    <img src="imagenes/slide3.jpg" alt="Cuidado médico familiar">
+                    <article class="caption">
+                        <p class="subtitulo_slide">SALUD PARA TU FAMILIA</p>
+                        <h2 class="titulo_slide">Cuidado Continuo las 24 Horas</h2>
+                        <p class="texto_slide">Servicio de urgencias y consultas programadas con trato cálido, humano y
+                            profesional.</p>
+                        <a href="#contacto" class="btn_celeste">Contáctanos Hoy</a>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+        <section class="seccion_ventajas ancho margen">
+            <article class="tarjeta_ventaja wow animate__animated animate__fadeInUp">
+                <span class="circulo_icono"><i class="icono_ventaja fa-solid fa-user-doctor"></i></span>
+                <h2 class="titulo_tarjeta">Médicos Certificados</h2>
+                <p class="texto_tarjeta">Especialistas con amplia trayectoria clínica dedicados a ofrecer diagnósticos
+                    seguros y trato cercano.</p>
+            </article>
+
+            <article class="tarjeta_ventaja wow animate__animated animate__fadeInUp">
+                <span class="circulo_icono"><i class="icono_ventaja fa-solid fa-microscope"></i></span>
+                <h2 class="titulo_tarjeta">Equipo Moderno</h2>
+                <p class="texto_tarjeta">Tecnología médica de última generación para resultados rápidos y tratamientos
+                    efectivos.</p>
+            </article>
+
+            <article class="tarjeta_ventaja wow animate__animated animate__fadeInUp">
+                <span class="circulo_icono"><i class="icono_ventaja fa-solid fa-truck-medical"></i></span>
+                <h2 class="titulo_tarjeta">Urgencias 24/7</h2>
+                <p class="texto_tarjeta">Atención inmediata todos los días del año para responder cuando más lo
+                    necesitas.</p>
+            </article>
+        </section>
+
+        <section id="nosotros" class="seccion_nosotros ancho margen">
+            <section class="galeria_nosotros wow animate__animated animate__fadeInLeft">
+                <figure class="foto_nosotros">
+                    <img src="imagenes/acerca1.jpg" alt="Instalaciones MedStar">
+                </figure>
+                <figure class="foto_nosotros">
+                    <img src="imagenes/acerca2.jpg" alt="Consulta médica">
+                </figure>
+                <article class="insignia_experiencia">
+                    <span class="numero_experiencia">30+</span>
+                    <span class="texto_experiencia">Años de Experiencia</span>
+                </article>
+            </section>
+
+            <article class="info_nosotros wow animate__animated animate__fadeInRight">
+                <p class="etiqueta_seccion">Sobre Nosotros</p>
+                <h2 class="titulo_seccion">Atención Médica Confiable y Humana</h2>
+                <p class="texto_normal">Nuestro equipo de médicos, enfermeras y especialistas trabaja unido para brindar
+                    servicios de salud integrales en cada etapa de tu vida.</p>
+
+                <article class="punto_nosotros">
+                    <i class="icono_punto fa-solid fa-stethoscope"></i>
+                    <section>
+                        <h3 class="subtitulo_punto">Expertos en Salud</h3>
+                        <p class="texto_normal">Valoración completa con seguimiento continuo y comunicación clara.</p>
+                    </section>
+                </article>
+
+                <article class="punto_nosotros">
+                    <i class="icono_punto fa-solid fa-heart-pulse"></i>
+                    <section>
+                        <h3 class="subtitulo_punto">Servicios Integrales</h3>
+                        <p class="texto_normal">Desde chequeos preventivos hasta atención especializada bajo un mismo
+                            techo.</p>
+                    </section>
+                </article>
+
+                <a href="#contacto" class="btn_celeste">Solicitar Información</a>
+            </article>
+        </section>
+
+        <section id="video" class="seccion_video ancho margen centrar">
+            <p class="etiqueta_seccion">Conoce Nuestra Clínica</p>
+            <h2 class="titulo_seccion">Recorrido por MedStar</h2>
+            <section class="caja_video">
+                <article class="contenedor_video">
+                    <iframe class="video_responsivo" src="https://www.youtube.com/embed/1rJU2ZbRtv0?si=T7bQPzTsM1q4HkhG"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </article>
+            </section>
+        </section>
+
+        <section id="servicios" class="seccion_servicios ancho margen centrar">
+            <p class="etiqueta_seccion">Lo Que Ofrecemos</p>
+            <h2 class="titulo_seccion">Nuestros Servicios</h2>
+
+            <section id="carousel" class="carrusel">
+                <section class="contenedor_botones">
+                    <a href="#" id="back-button" class="flecha_carrusel">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </a>
+                    <a href="#" id="forward-button" class="flecha_carrusel">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+                </section>
+
+                <section id="slide-container" class="contenedor_slides">
+                    <article class="slide" data-slideindex="0">
+                        <figure class="foto_servicio">
+                            <img src="imagenes/servicio1.jpg" alt="Chequeo General">
+                        </figure>
+                        <section class="contenido_servicio">
+                            <h3 class="titulo_tarjeta">Chequeo General</h3>
+                            <p class="texto_tarjeta">Evaluación médica preventiva completa para cuidar tu salud
+                                integral.</p>
+                            <a href="#contacto" class="btn_celeste">Agendar</a>
+                        </section>
+                    </article>
+
+                    <article class="slide" data-slideindex="1">
+                        <figure class="foto_servicio">
+                            <img src="imagenes/servicio2.jpg" alt="Cuidado Dental">
+                        </figure>
+                        <section class="contenido_servicio">
+                            <h3 class="titulo_tarjeta">Cuidado Dental</h3>
+                            <p class="texto_tarjeta">Limpiezas, ortodoncia y tratamientos dentales sin dolor.</p>
+                            <a href="#contacto" class="btn_celeste">Agendar</a>
+                        </section>
+                    </article>
+
+                    <article class="slide" data-slideindex="2">
+                        <figure class="foto_servicio">
+                            <img src="imagenes/servicio3.jpg" alt="Cardiología">
+                        </figure>
+                        <section class="contenido_servicio">
+                            <h3 class="titulo_tarjeta">Cardiología</h3>
+                            <p class="texto_tarjeta">Estudios del corazón y control preventivo con especialistas.</p>
+                            <a href="#contacto" class="btn_celeste">Agendar</a>
+                        </section>
+                    </article>
+
+                    <article class="slide" data-slideindex="3">
+                        <figure class="foto_servicio">
+                            <img src="imagenes/servicio4.jpg" alt="Oftalmología">
+                        </figure>
+                        <section class="contenido_servicio">
+                            <h3 class="titulo_tarjeta">Oftalmología</h3>
+                            <p class="texto_tarjeta">Examen visual completo, diagnóstico y salud ocular.</p>
+                            <a href="#contacto" class="btn_celeste">Agendar</a>
+                        </section>
+                    </article>
+
+                    <article class="slide" data-slideindex="4">
+                        <figure class="foto_servicio">
+                            <img src="imagenes/servicio5.jpg" alt="Urgencias 24/7">
+                        </figure>
+                        <section class="contenido_servicio">
+                            <h3 class="titulo_tarjeta">Urgencias 24/7</h3>
+                            <p class="texto_tarjeta">Atención inmediata y estabilización médica en todo momento.</p>
+                            <a href="#contacto" class="btn_celeste">Agendar</a>
+                        </section>
+                    </article>
+
+                    <article class="slide" data-slideindex="5">
+                        <figure class="foto_servicio">
+                            <img src="imagenes/servicio6.jpg" alt="Laboratorio Clínico">
+                        </figure>
+                        <section class="contenido_servicio">
+                            <h3 class="titulo_tarjeta">Laboratorio Clínico</h3>
+                            <p class="texto_tarjeta">Análisis clínicos precisos con entrega rápida de resultados.</p>
+                            <a href="#contacto" class="btn_celeste">Agendar</a>
+                        </section>
+                    </article>
+                </section>
+
+                <section class="slide-indicators">
+                    <a href="#" class="slide-indicator active"></a>
+                    <a href="#" class="slide-indicator"></a>
+                    <a href="#" class="slide-indicator indicador_tablet"></a>
+                    <a href="#" class="slide-indicator indicador_movil"></a>
+                    <a href="#" class="slide-indicator indicador_movil"></a>
+                    <a href="#" class="slide-indicator indicador_movil"></a>
+                </section>
+            </section>
+        </section>
+
+        <section id="galeria" class="seccion_galeria ancho margen centrar">
+            <p class="etiqueta_seccion">Instalaciones Modernas</p>
+            <h2 class="titulo_seccion">Nuestra Galería</h2>
+
+            <section class="galeria_fotos">
+                <a data-fancybox="gallery" data-src="imagenes/galeria1.jpg" data-caption="Sala de Espera">
+                    <figure><img src="imagenes/galeria1.jpg" alt="Sala de Espera"></figure>
+                </a>
+                <a data-fancybox="gallery" data-src="imagenes/galeria2.jpg" data-caption="Resonancia Magnética">
+                    <figure><img src="imagenes/galeria2.jpg" alt="Resonancia Magnética"></figure>
+                </a>
+                <a data-fancybox="gallery" data-src="imagenes/galeria3.jpg" data-caption="Área de Hospitalización">
+                    <figure><img src="imagenes/galeria3.jpg" alt="Área de Hospitalización"></figure>
+                </a>
+                <a data-fancybox="gallery" data-src="imagenes/galeria4.jpg" data-caption="Especialista en Oftalmología">
+                    <figure><img src="imagenes/galeria4.jpg" alt="Especialista en Oftalmología"></figure>
+                </a>
+                <a data-fancybox="gallery" data-src="imagenes/galeria5.jpg" data-caption="Instrumental Dental">
+                    <figure><img src="imagenes/galeria5.jpg" alt="Instrumental Dental"></figure>
+                </a>
+                <a data-fancybox="gallery" data-src="imagenes/galeria6.jpg" data-caption="Cirugía Dental">
+                    <figure><img src="imagenes/galeria6.jpg" alt="Cirugía Dental"></figure>
+                </a>
+            </section>
+        </section>
+
+        <section id="equipo" class="seccion_equipo ancho margen centrar">
+            <p class="etiqueta_seccion">Nuestros Especialistas</p>
+            <h2 class="titulo_seccion">Equipo Médico</h2>
+
+            <section class="contenedor_equipo">
+                <figure class="banner">
+                    <img src="imagenes/doctor1.jpg" alt="Dra. Yasmin Abdulaziz">
+                    <div class="info">
+                        <h3>Dra. Yasmin Abdulaziz</h3>
+                        <p>Ginecología</p>
+                        <section class="redes_doctor">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        </section>
+                    </div>
+                </figure>
+
+                <figure class="banner">
+                    <img src="imagenes/doctor2.jpg" alt="Dr. Noah William">
+                    <div class="info">
+                        <h3>Dr. Noah William</h3>
+                        <p>Radiología</p>
+                        <section class="redes_doctor">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        </section>
+                    </div>
+                </figure>
+
+                <figure class="banner">
+                    <img src="imagenes/doctor3.jpg" alt="Dra. Helen David">
+                    <div class="info">
+                        <h3>Dra. Helen David</h3>
+                        <p>Neurología</p>
+                        <section class="redes_doctor">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        </section>
+                    </div>
+                </figure>
+
+                <figure class="banner">
+                    <img src="imagenes/doctor4.jpg" alt="Dr. Ammad Khan">
+                    <div class="info">
+                        <h3>Dr. Ammad Khan</h3>
+                        <p>Anestesiología</p>
+                        <section class="redes_doctor">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        </section>
+                    </div>
+                </figure>
+            </section>
+        </section>
+
+        <section class="seccion_aliados ancho margen centrar">
+            <p class="etiqueta_seccion">Convenios Médicos</p>
+            <section class="lista_aliados">
+                <figure class="logo_aliado"><img src="imagenes/socio1.png" alt="Aliado 1"></figure>
+                <figure class="logo_aliado"><img src="imagenes/socio2.png" alt="Aliado 2"></figure>
+                <figure class="logo_aliado"><img src="imagenes/socio3.png" alt="Aliado 3"></figure>
+                <figure class="logo_aliado"><img src="imagenes/socio4.png" alt="Aliado 4"></figure>
+                <figure class="logo_aliado"><img src="imagenes/socio5.png" alt="Aliado 5"></figure>
+            </section>
+        </section>
+
+        <section id="faq" class="seccion_faq ancho margen">
+            <figure class="foto_faq">
+                <img src="imagenes/faq.jpg" alt="Consultas médicas frecuentes">
+            </figure>
+
+            <section class="lista_faq">
+                <p class="etiqueta_seccion">Dudas Comunes</p>
+                <h2 class="titulo_seccion">Preguntas Frecuentes</h2>
+
+                <article class="acordeon">
+                    <header class="acordeon_titulo">
+                        <h3>¿Qué síntomas indican que debo acudir al médico?</h3>
+                        <i class="icono_acordeon fa-solid fa-circle-arrow-down"></i>
+                    </header>
+                    <section class="acordeon_contenido">
+                        <p>Si presentas fiebre persistente, mareos, dolor en el pecho, dificultad para respirar o
+                            síntomas que duren más de 48 horas, acude a valoración médica oportuna.</p>
+                    </section>
+                </article>
+
+                <article class="acordeon">
+                    <header class="acordeon_titulo">
+                        <h3>¿Cada cuánto debo hacerme un chequeo general?</h3>
+                        <i class="icono_acordeon fa-solid fa-circle-arrow-down"></i>
+                    </header>
+                    <section class="acordeon_contenido">
+                        <p>Se recomienda realizar una revisión general al menos una vez al año para prevenir
+                            enfermedades y detectar a tiempo cualquier alteración.</p>
+                    </section>
+                </article>
+
+                <article class="acordeon">
+                    <header class="acordeon_titulo">
+                        <h3>¿Atienden urgencias sin cita previa?</h3>
+                        <i class="icono_acordeon fa-solid fa-circle-arrow-down"></i>
+                    </header>
+                    <section class="acordeon_contenido">
+                        <p>Sí, nuestro departamento de urgencias recibe pacientes las 24 horas del día, los 7 días de la
+                            semana.</p>
+                    </section>
+                </article>
+
+                <article class="acordeon">
+                    <header class="acordeon_titulo">
+                        <h3>¿Qué debo llevar a mi primera consulta?</h3>
+                        <i class="icono_acordeon fa-solid fa-circle-arrow-down"></i>
+                    </header>
+                    <section class="acordeon_contenido">
+                        <p>Trae una identificación oficial, tus estudios de laboratorio previos si cuentas con ellos y
+                            la lista de medicamentos que tomas actualmente.</p>
+                    </section>
+                </article>
+            </section>
+        </section>
+
+        <section id="contacto" class="seccion_contacto ancho margen">
+            <section class="centrar">
+                <p class="etiqueta_seccion">Ponte en Contacto</p>
+                <h2 class="titulo_seccion">Contáctanos</h2>
+            </section>
+
+            <section class="contenedor_contacto">
+                <section class="info_contacto">
+                    <article class="tarjeta_info">
+                        <i class="icono_info fa-solid fa-phone"></i>
+                        <h3>Teléfono</h3>
+                        <p>(999) 123-4567</p>
+                    </article>
+
+                    <article class="tarjeta_info">
+                        <i class="icono_info fa-solid fa-clock"></i>
+                        <h3>Horario</h3>
+                        <p>Lun - Sáb: 8:00 AM - 8:00 PM</p>
+                    </article>
+
+                    <article class="tarjeta_info">
+                        <i class="icono_info fa-solid fa-location-dot"></i>
+                        <h3>Dirección</h3>
+                        <p>Av. Médica #120, Mérida</p>
+                    </article>
+                </section>
+
+                <form class="formulario_contacto">
+                    <h3>Envíanos un Mensaje</h3>
+                    <input type="text" class="campo_form" placeholder="Nombre completo*" required>
+                    <input type="email" class="campo_form" placeholder="Correo electrónico*" required>
+                    <input type="tel" class="campo_form" placeholder="Teléfono*" required>
+                    <textarea class="area_form" placeholder="Escribe tu mensaje*" required></textarea>
+                    <button type="submit" class="btn_celeste">Enviar Mensaje</button>
+                </form>
+            </section>
+        </section>
+    </main>
+
+    <footer class="pie_pagina">
+        <section class="contenedor_pie ancho margen">
+            <article class="col_pie">
+                <figure class="logo_footer">
+                    <img src="imagenes/logo_footer.png" alt="MedStar">
+                </figure>
+                <p>Servicios médicos integrales con tecnología moderna y médicos especialistas a tu alcance.</p>
+            </article>
+
+            <article class="col_pie">
+                <h3>Enlaces Rápidos</h3>
+                <a href="#inicio">Inicio</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#galeria">Galería</a>
+                <a href="#contacto">Contacto</a>
+            </article>
+
+            <article class="col_pie">
+                <h3>Síguenos</h3>
+                <section class="redes_pie">
+                    <a href="#"><i class="icono_red_pie fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="icono_red_pie fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="icono_red_pie fa-brands fa-whatsapp"></i></a>
+                </section>
+            </article>
+        </section>
+        <p class="derechos centrar">© 2026 MedStar Clínica Médica. Todos los derechos reservados.</p>
+    </footer>
+
+    <section id="modal" class="modal">
+        <article class="caja_modal">
+            <p class="tachita">
+                <i id="cerrarmodal" class="icono_cerrar fa-solid fa-circle-xmark"></i>
+            </p>
+            <h2 class="titulo_modal">Agenda tu Cita Médica</h2>
+            <p class="texto_modal">Obtén 50% de descuento en tu primer chequeo general programando hoy mismo.</p>
+            <form class="formulario_modal">
+                <input type="text" class="campo_form" placeholder="Nombre*" required>
+                <input type="email" class="campo_form" placeholder="Correo*" required>
+                <input type="tel" class="campo_form" placeholder="Teléfono*" required>
+                <button type="submit" class="btn_celeste">Confirmar Cita</button>
+            </form>
+        </article>
+    </section>
+
+    <a href="#inicio" class="btn_subir">
+        <i class="icono_subir fa-solid fa-circle-arrow-up"></i>
+    </a>
+
+    <script>
+        $("#iconomenu").click(function () {
+            $("#cajamenu").slideToggle();
+        });
+    </script>
+
+    <script>
+        $(function () {
+            $(".rslides").responsiveSlides({
+                auto: true,
+                pager: false,
+                nav: true,
+                speed: 500,
+                prevText: "<",
+                nextText: ">",
+                namespace: "callbacks"
+            });
+        });
+    </script>
+
+    <script>
+        $(".acordeon_titulo").click(function () {
+            var t = $(this);
+            var tp = t.next();
+            tp.slideToggle();
+        });
+    </script>
+
+    <script>
+        var modal = document.getElementById("modal");
+        var abrir = document.getElementById("abrirmodal");
+        var cerrar = document.getElementById("cerrarmodal");
+
+        abrir.onclick = function () {
+            modal.style.display = "block";
+        }
+        cerrar.onclick = function () {
+            modal.style.display = "none";
+        }
+        window.onclick = function (event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        };
+    </script>
+
+    <script>
+        new WOW().init();
+    </script>
+
+    <script>
+        Fancybox.bind('[data-fancybox="gallery"]', {});
+    </script>
+
+    <script src="carrousel.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,131 @@
+@media(max-width: 1060px) {
+    .seccion_nosotros {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .seccion_faq {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .contenedor_contacto {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .galeria_fotos {
+        grid-template: repeat(3, auto) / repeat(2, 1fr);
+    }
+
+    .contenedor_equipo {
+        grid-template: repeat(2, auto) / repeat(2, 1fr);
+    }
+
+    .slide {
+        min-width: 48%;
+    }
+
+    .indicador_tablet {
+        display: flex;
+    }
+}
+
+@media(max-width: 768px) {
+    .barra_superior {
+        display: none;
+    }
+
+    .btn_menu {
+        display: block;
+    }
+
+    .btn_cita_nav {
+        display: none;
+    }
+
+    .lista_menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--blanco);
+        flex-direction: column;
+        padding: 15px 25px;
+        z-index: 100;
+        box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+    }
+
+    .enlace_menu {
+        padding: 8px 0;
+        display: block;
+
+    }
+
+    .seccion_ventajas {
+        flex-direction: column;
+    }
+
+    .contenedor_pie {
+        flex-direction: column;
+    }
+
+    .slide {
+        min-width: 100%;
+    }
+
+    .indicador_movil {
+        display: flex;
+    }
+}
+
+@media(max-width: 480px) {
+    .titulo_slide {
+        font-size: 28px;
+        line-height: 36px;
+    }
+
+    .caption {
+        padding: 20px 35px;
+    }
+
+    .rslides img {
+        height: 440px;
+    }
+
+    .foto_nosotros {
+        width: 100%;
+    }
+
+    .foto_nosotros img {
+        height: 220px;
+    }
+
+    .galeria_fotos {
+        grid-template: repeat(6, auto) / auto;
+        column-gap: 0;
+        row-gap: 12px;
+    }
+
+    .contenedor_equipo {
+        grid-template: repeat(4, auto) / auto;
+        column-gap: 0;
+        row-gap: 20px;
+    }
+
+    .titulo_seccion {
+        font-size: 26px;
+        line-height: 34px;
+    }
+
+    .btn_subir {
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .seccion_video {
+        padding-top: 20px;
+        padding-bottom: 30px;
+    }
+}
