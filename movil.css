@@ -25,10 +25,6 @@
     .slide {
         min-width: 48%;
     }
-
-    .indicador_tablet {
-        display: flex;
-    }
 }
 
 @media(max-width: 768px) {
@@ -73,10 +69,6 @@
 
     .slide {
         min-width: 100%;
-    }
-
-    .indicador_movil {
-        display: flex;
     }
 }
 

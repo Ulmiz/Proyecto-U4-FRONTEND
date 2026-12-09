@@ -424,9 +424,10 @@ img {
 }
 
 .contenedor_slides {
-    overflow: hidden;
+    overflow-x: scroll;
+    overflow-y: hidden;
     display: flex;
-    gap: 20px;
+    gap: 10px;
 }
 
 .slide {
@@ -436,7 +437,6 @@ img {
     border-radius: 10px;
     overflow: hidden;
     text-align: center;
-    transition: all 0.6s;
 }
 
 .foto_servicio {
@@ -483,14 +483,6 @@ img {
     width: 24px;
     border-radius: 10px;
     background-color: var(--celeste);
-}
-
-.indicador_tablet {
-    display: none;
-}
-
-.indicador_movil {
-    display: none;
 }
 
 .seccion_galeria {

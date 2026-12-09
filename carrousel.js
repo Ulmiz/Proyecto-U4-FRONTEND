@@ -1,104 +1,69 @@
 function autoplayCarousel() {
     const carouselEl = document.getElementById("carousel");
     const slideContainerEl = carouselEl.querySelector("#slide-container");
-    const slides = Array.from(carouselEl.querySelectorAll(".slide"));
-    const indicators = Array.from(carouselEl.querySelectorAll(".slide-indicator"));
-    const backButtonEl = document.querySelector("#back-button");
-    const forwardButtonEl = document.querySelector("#forward-button");
-
-    let currentPage = 0;
-    let autoplay = null;
-
-    const getMetrics = () => {
-        const slideWidth = slides[0].offsetWidth;
-        const cardsPerView = Math.max(1, Math.round(slideContainerEl.clientWidth / slideWidth));
-        const totalPages = Math.ceil(slides.length / cardsPerView);
-        return { cardsPerView, totalPages };
-    };
-
-    const updateIndicators = () => {
-        const activeEl = carouselEl.querySelector(".slide-indicator.active");
-        if (activeEl) {
-            activeEl.classList.remove("active");
-        }
-        if (indicators[currentPage]) {
-            indicators[currentPage].classList.add("active");
-        }
-    };
-
-    const goToPage = (page) => {
-        const { cardsPerView, totalPages } = getMetrics();
-        if (page >= totalPages) {
-            currentPage = 0;
-        } else if (page < 0) {
-            currentPage = totalPages - 1;
-        } else {
-            currentPage = page;
-        }
-        const targetIndex = Math.min(currentPage * cardsPerView, slides.length - 1);
-        const targetSlide = slides[targetIndex];
-        const offset = targetSlide.offsetLeft - slideContainerEl.offsetLeft;
-        slides.forEach((slide) => {
-            slide.style.transform = `translate(-${offset}px, 0)`;
-        });
-        updateIndicators();
-    };
-
-    const stopAutoplay = () => {
-        if (autoplay !== null) {
-            clearInterval(autoplay);
-            autoplay = null;
-        }
-    };
-
-    const startAutoplay = () => {
-        stopAutoplay();
-        autoplay = setInterval(() => goToPage(currentPage + 1), 3000);
-    };
-
-    backButtonEl.addEventListener("click", (e) => {
-        e.preventDefault();
-        goToPage(currentPage - 1);
-        startAutoplay();
+    const slideEl = carouselEl.querySelector(".slide");
+    let slideWidth = slideEl.offsetWidth;
+    document
+        .querySelector("#back-button")
+        .addEventListener("click", () => navigate("backward"));
+    document
+        .querySelector("#forward-button")
+        .addEventListener("click", () => navigate("forward"));
+    document.querySelectorAll(".slide-indicator").forEach((dot, index) => {
+        dot.addEventListener("click", () => navigate(index));
+        dot.addEventListener("mouseenter", () => clearInterval(autoplay));
     });
-
-    forwardButtonEl.addEventListener("click", (e) => {
-        e.preventDefault();
-        goToPage(currentPage + 1);
-        startAutoplay();
-    });
-
-    indicators.forEach((dot, index) => {
-        dot.addEventListener("click", (e) => {
-            e.preventDefault();
-            goToPage(index);
-            startAutoplay();
-        });
-    });
-
     document.addEventListener("keydown", (e) => {
         if (e.code === "ArrowLeft") {
-            goToPage(currentPage - 1);
-            startAutoplay();
+            clearInterval(autoplay);
+            navigate("backward");
         } else if (e.code === "ArrowRight") {
-            goToPage(currentPage + 1);
-            startAutoplay();
+            clearInterval(autoplay);
+            navigate("forward");
         }
     });
-
     window.addEventListener("resize", () => {
-        const { totalPages } = getMetrics();
-        if (currentPage >= totalPages) {
-            currentPage = totalPages - 1;
-        }
-        goToPage(currentPage);
+        slideWidth = slideEl.offsetWidth;
     });
-
-    carouselEl.addEventListener("mouseenter", stopAutoplay);
-    carouselEl.addEventListener("mouseleave", startAutoplay);
-
-    goToPage(0);
-    startAutoplay();
+    const autoplay = setInterval(() => navigate("forward"), 3000);
+    slideContainerEl.addEventListener("mouseenter", () =>
+        clearInterval(autoplay)
+    );
+    const getNewScrollPosition = (arg) => {
+        const gap = 10;
+        const maxScrollLeft = slideContainerEl.scrollWidth - slideWidth;
+        if (arg === "forward") {
+            const x = slideContainerEl.scrollLeft + slideWidth + gap;
+            return x <= maxScrollLeft ? x : 0;
+        } else if (arg === "backward") {
+            const x = slideContainerEl.scrollLeft - slideWidth - gap;
+            return x >= 0 ? x : maxScrollLeft;
+        } else if (typeof arg === "number") {
+            const x = arg * (slideWidth + gap);
+            return x;
+        }
+    };
+    const navigate = (arg) => {
+        slideContainerEl.scrollLeft = getNewScrollPosition(arg);
+    };
+    const slideObserver = new IntersectionObserver(
+        (entries, observer) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    const slideIndex = entry.target.dataset.slideindex;
+                    carouselEl
+                        .querySelector(".slide-indicator.active")
+                        .classList.remove("active");
+                    carouselEl
+                        .querySelectorAll(".slide-indicator")
+                    [slideIndex].classList.add("active");
+                }
+            });
+        },
+        { root: slideContainerEl, threshold: 0.1 }
+    );
+    document.querySelectorAll(".slide").forEach((slide) => {
+        slideObserver.observe(slide);
+    });
 }
-
 autoplayCarousel();
